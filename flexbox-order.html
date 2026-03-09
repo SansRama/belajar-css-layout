@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+    <style>
+        .container{
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+        }
+        .content{
+            width: 200px;
+            background-color: aqua;
+            border: 2px solid blue;
+            margin: 10px;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="content" style="order: 2;">
+            <h1>Ini Konten 1</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum eum deleniti tempora accusamus odio consequatur minus excepturi unde impedit quos voluptates repellendus quas maxime facere amet quia, sit modi vitae!</p>
+        </div>
+        <div class="content" style="order: 3;">
+            <h1>Ini Konten 2</h1>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dignissimos tenetur sed aperiam quibusdam dicta suscipit fuga debitis animi, optio, saepe molestiae qui tempore itaque laborum sequi minima, dolor aspernatur perspiciatis.</p>
+        </div>
+        <div class="content" style="order: 1;">
+            <h1>Ini Konten 3</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sapiente veritatis rerum modi adipisci aliquid minus nulla ad reprehenderit sit. Exercitationem fuga quisquam tempore sint ducimus asperiores, in voluptatem odio nisi.</p>
+        </div>
+    </div>
+</body>
+</html>
